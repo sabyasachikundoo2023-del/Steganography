@@ -1,0 +1,13 @@
+# Web Interface
+streamlit
+
+# Image and Data Processing
+numpy
+pillow
+
+# Computer Vision and Video Handling
+opencv-python-headless
+
+# Animations and UI Enhancements
+streamlit-lottie
+requests
